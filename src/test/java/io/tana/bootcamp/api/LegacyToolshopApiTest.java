@@ -60,7 +60,7 @@ public class LegacyToolshopApiTest {
         List<String> names = new ArrayList<>();
         given()
             .when().get("https://api.practicesoftwaretesting.com/categories")
-            .then().statusCode(anyOf(is(200), is(404), is(500)));
+            .then().statusCode(200);
     }
 
     // @Test
